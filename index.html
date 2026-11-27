@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Javascript</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+
+    
+    <h1>Customer Registration Form</h1>
+
+    <form id="contact_form">
+      <label for="name">Full Name</label>
+      <input type="text" id="fullname" placeholder="Enter your Full name" required/>
+      <br /><br />
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="Enter your email address" required />
+      <br /><br />
+      <label for="number">Phone number</label>
+      <input type="tel" id="number" placeholder="Enter your phone number" required />
+      <br /><br />
+
+      <label for="description">About Yourself</label>
+      <textarea name="description" id="description" rows="4" placeholder="Tell us About Yourself" required></textarea>
+      <br /><br />
+      <button type="submit">Register Customer</button>
+    </form>
+
+    <div id="customerprofile"></div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
