@@ -9,7 +9,7 @@ body {
     width: 50%;
     margin: auto;
     background-color: white;
-    padding: 1rem;
+    padding: 2rem;
     border-radius: 1rem;
 }
 .container h1 {
@@ -28,7 +28,7 @@ label {
 input {
     width: 100%;
     margin-top: 1.2rem;
-    padding: 0.5rem;
+    padding: 0.2rem;
     border-radius: 0.5rem;
 }
 textarea {
