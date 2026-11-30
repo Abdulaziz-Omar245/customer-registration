@@ -5,7 +5,7 @@ form.addEventListener("submit", handleSubmit);
 function handleSubmit(event) {
     event.preventDefault();
     
-    console.log("function is running")
+    // console.log("function is running")
     const fullName = document.getElementById("fullname").value
 
     console.log(fullName.trim())
